@@ -18,7 +18,7 @@ export const testimonials: readonly Testimonial[] = [
     role: 'Family Guest',
     company: 'Private Residence',
     quote:
-      'The vehicle was spotless and the driver was courteous. It felt like a premium service rather than just a taxi.',
+      'The vehicle was spotless and the driver was courteous. It felt like a dependable service rather than just a taxi.',
     rating: 5,
   },
   {

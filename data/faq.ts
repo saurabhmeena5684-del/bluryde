@@ -19,6 +19,6 @@ export const faq: readonly FAQ[] = [
     id: 'faq-vehicles',
     question: 'What types of vehicles are available?',
     answer:
-      'We offer executive sedans, premium SUVs, and spacious group vehicles depending on your journey.',
+      'We offer executive sedans, spacious SUVs, and comfortable group vehicles depending on your journey.',
   },
 ];

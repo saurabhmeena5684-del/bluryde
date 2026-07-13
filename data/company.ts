@@ -4,9 +4,9 @@ import type { Company } from "@/types/content";
 
 export const company: Company = {
   name: "BluRyde",
-  tagline: "Premium taxi booking for modern travelers",
+  tagline: "Reliable taxi booking for modern travelers",
   description:
-    "BluRyde is a premium taxi booking experience designed for travelers who value comfort, reliability, and polished service.",
+    "BluRyde is a reliable taxi booking experience designed for travelers who value comfort, safety, and polished service.",
   domain: "bluryde.in",
   whatsappNumber: "+91 9680960236",
   whatsappLink: "https://wa.me/919680960236",

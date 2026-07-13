@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   ...defaultMetadata,
-  title: "BluRyde | Premium Taxi Booking",
+  title: "BluRyde | Reliable Taxi Booking",
   description:
-    "Premium taxi booking for airport transfers, business travel, and city mobility with WhatsApp-led booking.",
+    "Reliable taxi booking for airport transfers, business travel, and city mobility with WhatsApp-led booking.",
   icons: {
     icon: [{ url: "/logos/Favicon.png", type: "image/png" }],
     shortcut: "/logos/Favicon.png",

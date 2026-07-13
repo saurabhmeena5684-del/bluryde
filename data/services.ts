@@ -7,7 +7,7 @@ export const services: readonly Service[] = [
     id: 'airport-transfer',
     title: 'Airport Transfers',
     description:
-      'Premium pickup and drop-off service for domestic and international arrivals with real-time flight monitoring.',
+      'Reliable pickup and drop-off service for domestic and international arrivals with real-time flight monitoring.',
     shortDescription: 'Reliable airport rides with flight-aware scheduling.',
     icon: 'plane',
     badge: 'Most booked',
@@ -28,7 +28,7 @@ export const services: readonly Service[] = [
     title: 'Outstation Travel',
     description:
       'Comfort-focused intercity trips designed for business visits, family travel, and weekend escapes.',
-    shortDescription: 'Luxury long-distance journeys with comfort in mind.',
+    shortDescription: 'Comfortable long-distance journeys with space and calm in mind.',
     icon: 'road',
     features: ['Round-trip planning', 'Comfort stops', 'Dedicated driver'],
   },

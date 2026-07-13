@@ -14,7 +14,7 @@ export function Section({
   ...props
 }: SectionProps) {
   return (
-    <Component className={cn("py-16 sm:py-20 lg:py-24", className)} {...props}>
+    <Component className={cn("py-10 sm:py-12 lg:py-16", className)} {...props}>
       {children}
     </Component>
   );

@@ -15,7 +15,7 @@ export const fleet: readonly FleetVehicle[] = [
   {
     id: 'suv',
     name: 'Premium SUV',
-    description: 'Spacious luxury for families, groups, and extra baggage.',
+    description: 'Spacious comfort for families, groups, and extra baggage.',
     capacity: 'Up to 6 passengers',
     image: '/images/fleet-suv.jpg',
     badge: 'Family Choice',
@@ -24,7 +24,7 @@ export const fleet: readonly FleetVehicle[] = [
   {
     id: 'tempo',
     name: 'Luxury Tempo',
-    description: 'Ideal for group transfers and premium event travel.',
+    description: 'Ideal for group transfers and reliable event travel.',
     capacity: 'Up to 8 passengers',
     image: '/images/fleet-tempo.jpg',
     badge: 'Group Travel',

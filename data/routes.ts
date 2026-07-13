@@ -10,7 +10,7 @@ export const routes: readonly Route[] = [
     destination: 'City Center',
     estimatedTime: '45-60 mins',
     priceHint: 'Starting from ₹1,200',
-    highlights: ['Meet and greet', 'Luggage support', 'Premium sedan'],
+    highlights: ['Meet and greet', 'Luggage support', 'Comfortable sedan'],
   },
   {
     id: 'hotel-business',

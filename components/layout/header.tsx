@@ -3,15 +3,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { Button } from "@/components/ui/button";
+import { Container } from "@/components/shared/container";
 import { navigation } from "@/data/navigation";
 import { company } from "@/data/company";
 import { buildWhatsAppLink } from "@/lib/constants/whatsapp";
-import { cn } from "@/lib/utils";
-import { Container } from "@/components/shared/container";
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -40,37 +38,37 @@ export function Header() {
   }, [isMobileMenuOpen]);
 
   const headerClassName = isScrolled
-    ? "sticky top-0 z-50 bg-white/90 shadow-[0_10px_35px_rgba(15,76,129,0.08)] backdrop-blur-xl transition-all duration-300"
+    ? "sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 shadow-[0_10px_30px_rgba(15,76,129,0.08)] backdrop-blur-xl transition-all duration-300"
     : "sticky top-0 z-50 bg-transparent transition-all duration-300";
 
   return (
     <header className={headerClassName}>
-      <Container className="py-4 sm:py-5 lg:py-6">
-        <div className="flex items-center justify-between rounded-full border border-slate-200/70 bg-white/80 px-3 py-3 shadow-[0_12px_40px_rgba(15,76,129,0.08)] backdrop-blur-xl sm:px-5 sm:py-3.5">
-          <Link href="/" className="flex items-center gap-4">
+      <Container className="py-3 sm:py-4 lg:py-5">
+        <div className="flex items-center justify-between rounded-full border border-slate-200/70 bg-white/80 px-2.5 py-2.5 shadow-[0_10px_30px_rgba(15,76,129,0.08)] backdrop-blur-xl sm:px-4 sm:py-3">
+          <Link href="/" className="flex items-center gap-3">
             <Image
               src="/logos/HeaderLogo.png"
               alt="BluRyde logo"
               width={224}
               height={72}
               priority
-              className="h-[72px] w-auto object-contain"
+              className={`w-auto object-contain transition-all duration-300 ${isScrolled ? "h-[54px]" : "h-[64px]"}`}
             />
             <div className="hidden md:block">
               <p className="text-sm font-semibold tracking-[0.24em] text-slate-900">{company.name}</p>
-              <p className="text-xs text-slate-500">Premium taxi booking</p>
+              <p className="text-xs text-slate-500">Reliable taxi booking</p>
             </div>
           </Link>
 
-          <nav className="hidden items-center gap-8 md:flex">
+          <nav className="hidden items-center gap-6 md:flex">
             {navigation.map((item) => (
-              <Link key={item.href} href={item.href} className="text-sm font-medium text-slate-700 transition hover:text-sky-700">
+              <Link key={item.href} href={item.href} className="relative text-sm font-medium text-slate-700 transition hover:text-sky-700 after:absolute after:bottom-[-6px] after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-sky-700 after:transition-transform after:duration-300 hover:after:scale-x-100">
                 {item.label}
               </Link>
             ))}
           </nav>
 
-          <div className="hidden items-center gap-3 md:flex">
+          <div className="hidden items-center gap-2 md:flex">
             <a
               href={buildWhatsAppLink(company.whatsappNumber)}
               target="_blank"
@@ -126,7 +124,7 @@ export function Header() {
               <div className="mb-8 flex items-center justify-between">
                 <div>
                   <p className="text-base font-semibold text-slate-900">{company.name}</p>
-                  <p className="text-sm text-slate-500">Book premium rides</p>
+                  <p className="text-sm text-slate-500">Book reliable rides</p>
                 </div>
                 <button
                   type="button"

@@ -1,14 +1,14 @@
 // Centralized homepage copy for BluRyde's marketing experience.
 
 export const heroContent = {
-  badge: "Premium taxi booking",
-  title: "Luxury rides for every journey.",
+  badge: "Trusted taxi booking",
+  title: "Reliable rides for every journey.",
   description:
-    "Book polished airport transfers, business travel, and city rides through WhatsApp with a premium experience from start to finish.",
+    "Book safe, comfortable airport transfers, business travel, and city rides through WhatsApp with a calm, professional experience from start to finish.",
   primaryCta: "Book via WhatsApp",
   secondaryCta: "Explore services",
   stats: [
-    { label: "Happy customers", value: "2.5k+" },
+    { label: "Happy travelers", value: "2.5k+" },
     { label: "Cities covered", value: "35+" },
     { label: "Trips completed", value: "18k+" },
   ],
@@ -16,12 +16,12 @@ export const heroContent = {
 
 export const whyChooseItems = [
   {
-    title: "Premium experience",
-    description: "Elegant vehicles and polished service for every ride.",
+    title: "Reliable service",
+    description: "Thoughtful vehicles and polished planning for every ride.",
   },
   {
-    title: "Reliable timing",
-    description: "Punctual pickups and real-time coordination for every trip.",
+    title: "Safe travel",
+    description: "Punctual pickups and careful coordination for every trip.",
   },
   {
     title: "Flexible booking",
@@ -34,8 +34,8 @@ export const whyChooseItems = [
 ] as const;
 
 export const finalCtaContent = {
-  title: "Ready to travel in comfort?",
+  title: "Ready to travel with confidence?",
   description:
-    "Let our team arrange your next premium ride with a simple WhatsApp booking experience.",
+    "Let our team arrange your next reliable ride with a simple WhatsApp booking experience.",
   ctaLabel: "Book taxi now",
 } as const;
